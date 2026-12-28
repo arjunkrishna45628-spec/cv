@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Secrets & environment
+.env
+.streamlit/secrets.toml
+
+# Local vector cache / indexes
+.cache/
+*.faiss
+*.pkl
+*.npz
+
+# OS / editor
+.DS_Store
+Thumbs.db
